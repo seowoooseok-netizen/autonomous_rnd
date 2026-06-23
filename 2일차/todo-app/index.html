@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>To Do</h1>
+      <p class="subtitle">매일 해야 할 일을 기록하세요</p>
+    </header>
+
+    <form class="input-form" id="todo-form">
+      <input
+        type="text"
+        id="todo-input"
+        class="todo-input"
+        placeholder="할 일을 입력하세요"
+        autocomplete="off"
+        maxlength="100"
+      >
+      <button type="submit" class="btn btn-add">추가</button>
+    </form>
+
+    <p class="empty-message" id="empty-message">등록된 할 일이 없습니다.</p>
+
+    <ul class="todo-list" id="todo-list"></ul>
+
+    <footer class="footer">
+      <span id="todo-count">0개 남음</span>
+      <button type="button" class="btn btn-clear" id="clear-completed" hidden>완료 항목 삭제</button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
