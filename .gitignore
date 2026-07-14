@@ -16,6 +16,8 @@ a# Environment variables
 *.zip
 *.db
 *.pdf
+*.pt
+*.npy
 */chroma_regulations/*
 */chroma_store/*
 
