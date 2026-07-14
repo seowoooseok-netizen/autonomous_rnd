@@ -1,0 +1,35 @@
+{
+  "threshold": 0.08,
+  "group_count": 3,
+  "groups": [
+    {
+      "group_id": "G01",
+      "txt_files": [
+        "A survey on large language model based autonomous agents.txt",
+        "Language_Models.txt",
+        "NeurIPS-2023-analyzing-vision-transformers-for-image-classification-in-class-embedding-space-Paper-Conference.txt",
+        "Physics-Guided Deep Learning.txt",
+        "data2vec.txt",
+        "supervised-contrastive-learning-Paper.txt"
+      ],
+      "suggested_name": "some_2019_understanding",
+      "size": 6
+    },
+    {
+      "group_id": "G02",
+      "txt_files": [
+        "보도자료.txt"
+      ],
+      "suggested_name": "5개_아우르는_낸드는",
+      "size": 1
+    },
+    {
+      "group_id": "G03",
+      "txt_files": [
+        "학칙.txt"
+      ],
+      "suggested_name": "되지_개정된_외의",
+      "size": 1
+    }
+  ]
+}

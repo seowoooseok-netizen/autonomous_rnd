@@ -1,0 +1,146 @@
+{
+  "count": 8,
+  "pair_count": 28,
+  "pairs": [
+    {
+      "txt_a": "data2vec.txt",
+      "txt_b": "supervised-contrastive-learning-Paper.txt",
+      "similarity": 0.2233
+    },
+    {
+      "txt_a": "A survey on large language model based autonomous agents.txt",
+      "txt_b": "Language_Models.txt",
+      "similarity": 0.2159
+    },
+    {
+      "txt_a": "A survey on large language model based autonomous agents.txt",
+      "txt_b": "Physics-Guided Deep Learning.txt",
+      "similarity": 0.2056
+    },
+    {
+      "txt_a": "Physics-Guided Deep Learning.txt",
+      "txt_b": "supervised-contrastive-learning-Paper.txt",
+      "similarity": 0.2053
+    },
+    {
+      "txt_a": "NeurIPS-2023-analyzing-vision-transformers-for-image-classification-in-class-embedding-space-Paper-Conference.txt",
+      "txt_b": "supervised-contrastive-learning-Paper.txt",
+      "similarity": 0.2019
+    },
+    {
+      "txt_a": "data2vec.txt",
+      "txt_b": "NeurIPS-2023-analyzing-vision-transformers-for-image-classification-in-class-embedding-space-Paper-Conference.txt",
+      "similarity": 0.199
+    },
+    {
+      "txt_a": "Language_Models.txt",
+      "txt_b": "Physics-Guided Deep Learning.txt",
+      "similarity": 0.1882
+    },
+    {
+      "txt_a": "data2vec.txt",
+      "txt_b": "Physics-Guided Deep Learning.txt",
+      "similarity": 0.1777
+    },
+    {
+      "txt_a": "A survey on large language model based autonomous agents.txt",
+      "txt_b": "data2vec.txt",
+      "similarity": 0.1765
+    },
+    {
+      "txt_a": "data2vec.txt",
+      "txt_b": "Language_Models.txt",
+      "similarity": 0.1715
+    },
+    {
+      "txt_a": "Language_Models.txt",
+      "txt_b": "supervised-contrastive-learning-Paper.txt",
+      "similarity": 0.1638
+    },
+    {
+      "txt_a": "A survey on large language model based autonomous agents.txt",
+      "txt_b": "NeurIPS-2023-analyzing-vision-transformers-for-image-classification-in-class-embedding-space-Paper-Conference.txt",
+      "similarity": 0.1628
+    },
+    {
+      "txt_a": "A survey on large language model based autonomous agents.txt",
+      "txt_b": "supervised-contrastive-learning-Paper.txt",
+      "similarity": 0.1627
+    },
+    {
+      "txt_a": "NeurIPS-2023-analyzing-vision-transformers-for-image-classification-in-class-embedding-space-Paper-Conference.txt",
+      "txt_b": "Physics-Guided Deep Learning.txt",
+      "similarity": 0.1615
+    },
+    {
+      "txt_a": "Language_Models.txt",
+      "txt_b": "NeurIPS-2023-analyzing-vision-transformers-for-image-classification-in-class-embedding-space-Paper-Conference.txt",
+      "similarity": 0.1269
+    },
+    {
+      "txt_a": "Physics-Guided Deep Learning.txt",
+      "txt_b": "학칙.txt",
+      "similarity": 0.0335
+    },
+    {
+      "txt_a": "A survey on large language model based autonomous agents.txt",
+      "txt_b": "학칙.txt",
+      "similarity": 0.0324
+    },
+    {
+      "txt_a": "supervised-contrastive-learning-Paper.txt",
+      "txt_b": "학칙.txt",
+      "similarity": 0.0216
+    },
+    {
+      "txt_a": "Language_Models.txt",
+      "txt_b": "학칙.txt",
+      "similarity": 0.0188
+    },
+    {
+      "txt_a": "보도자료.txt",
+      "txt_b": "학칙.txt",
+      "similarity": 0.0182
+    },
+    {
+      "txt_a": "data2vec.txt",
+      "txt_b": "학칙.txt",
+      "similarity": 0.0173
+    },
+    {
+      "txt_a": "NeurIPS-2023-analyzing-vision-transformers-for-image-classification-in-class-embedding-space-Paper-Conference.txt",
+      "txt_b": "학칙.txt",
+      "similarity": 0.0147
+    },
+    {
+      "txt_a": "supervised-contrastive-learning-Paper.txt",
+      "txt_b": "보도자료.txt",
+      "similarity": 0.0081
+    },
+    {
+      "txt_a": "Physics-Guided Deep Learning.txt",
+      "txt_b": "보도자료.txt",
+      "similarity": 0.0061
+    },
+    {
+      "txt_a": "A survey on large language model based autonomous agents.txt",
+      "txt_b": "보도자료.txt",
+      "similarity": 0.0056
+    },
+    {
+      "txt_a": "NeurIPS-2023-analyzing-vision-transformers-for-image-classification-in-class-embedding-space-Paper-Conference.txt",
+      "txt_b": "보도자료.txt",
+      "similarity": 0.0055
+    },
+    {
+      "txt_a": "Language_Models.txt",
+      "txt_b": "보도자료.txt",
+      "similarity": 0.0036
+    },
+    {
+      "txt_a": "data2vec.txt",
+      "txt_b": "보도자료.txt",
+      "similarity": 0.0033
+    }
+  ]
+}
